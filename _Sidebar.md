@@ -5,7 +5,7 @@
 ### Design Thinking
 
 - [[0. ED Worksheet]]
-- [[1. Team Information]]
+
 - [[2. Pertinent Information Gathering]]
 - [[4. Concept Generation]]
 - [[5. Concept Evaluation and Product Architecture]]
